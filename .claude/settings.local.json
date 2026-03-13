@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/1214181/.claude/**)",
+      "Bash(mkdir -p \"C:/Users/1214181/.claude/skills/research\"\nmkdir -p \"C:/Users/1214181/.claude/skills/html-presentation\"\necho \"Directories created\")",
+      "WebSearch",
+      "WebFetch(domain:happist.com)",
+      "WebFetch(domain:www.newsspace.kr)",
+      "WebFetch(domain:beomdolee.com)",
+      "WebFetch(domain:industrymarket.co.kr)",
+      "Bash(cd \"D:/Antigravity_Project/landing_page\" && npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --yes 2>&1)",
+      "Bash(cd \"D:/Antigravity_Project/landing_page\" && npx create-next-app@latest coffee-landing --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --yes 2>&1)",
+      "Bash(cd \"D:/Antigravity_Project/landing_page/coffee-landing\" && npx shadcn@latest init --yes 2>&1)",
+      "Bash(cd \"D:/Antigravity_Project/landing_page/coffee-landing\" && echo \"\" | npx shadcn@latest init --defaults 2>&1)",
+      "Bash(cd \"D:/Antigravity_Project/landing_page/coffee-landing\" && npx shadcn@latest add card badge table progress separator --yes 2>&1)",
+      "Bash(cd \"D:/Antigravity_Project/landing_page/coffee-landing\" && npm run build 2>&1)",
+      "Bash(cd \"D:\\\\Antigravity_Project\\\\landing_page\\\\coffee-landing\" && npx tsc --noEmit 2>&1 | head -40)",
+      "Bash(cd \"D:\\\\Antigravity_Project\\\\landing_page\" && mv coffee-landing/.gitignore . && mv coffee-landing/.git . && mv coffee-landing/.next . && mv coffee-landing/components.json . && mv coffee-landing/eslint.config.mjs . && mv coffee-landing/next.config.ts . && mv coffee-landing/next-env.d.ts . && mv coffee-landing/node_modules . && mv coffee-landing/package.json . && mv coffee-landing/package-lock.json . && mv coffee-landing/postcss.config.mjs . && mv coffee-landing/public . && mv coffee-landing/README.md . && mv coffee-landing/src . && mv coffee-landing/tsconfig.json . && mv coffee-landing/tsconfig.tsbuildinfo . && echo \"Done\")",
+      "Bash(taskkill /F /IM node.exe 2>&1; echo \"done\")"
+    ]
+  }
+}
